@@ -79,7 +79,7 @@ ExpenseFlow/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ExpenseFlow.git
+git clone https://github.com/uzairan0786-alt/ExpenseFlow.git
 cd ExpenseFlow
 ```
 
