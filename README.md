@@ -1,34 +1,102 @@
-# ExpenseFlow
+# ExpenseFlow – Expense Tracker & Budget Management System
 
-ExpenseFlow is a beginner-friendly MERN stack expense tracking and budget management application.
+ExpenseFlow is a full-stack MERN application designed to help users manage their personal finances. Users can track income and expenses, manage budgets, monitor financial activity through a dashboard, and manage their profiles.
 
-## Technologies
+The application also includes authentication, role-based authorization, and an admin panel.
 
-- React + Vite
+## Features
+
+### User Features
+- User registration and login
+- Secure authentication using JWT
+- Password hashing
+- Protected routes
+- Personal dashboard with financial summaries
+- Add, view, edit, and delete transactions
+- Categorize income and expenses
+- Create and manage budgets
+- View financial charts and reports
+- Manage user profile
+- Logout functionality
+
+### Admin Features
+- Admin dashboard
+- View registered users
+- View transaction records
+- Delete transactions
+- Role-based access control
+
+## Technologies Used
+
+**Frontend**
+- React.js
+- React Router DOM
 - Bootstrap 5
-- Node.js + Express
-- MongoDB + Mongoose
-- JWT authentication with HTTP-only cookies
-- bcryptjs password hashing
+- Bootstrap Icons
 - Recharts
+- JavaScript
+- HTML5
+- CSS3
 
-## Requirements
+**Backend**
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- JSON Web Token (JWT)
+- bcrypt
+- Cookie Parser
 
-- Node.js and npm
-- MongoDB Community Server running locally, or a MongoDB Atlas connection
+## Project Structure
 
-## Setup
+```text
+ExpenseFlow/
+│
+├── client/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── context/
+│   │   ├── pages/
+│   │   └── services/
+│   ├── package.json
+│   └── index.html
+│
+├── server/
+│   ├── config/
+│   ├── controllers/
+│   ├── middleware/
+│   ├── models/
+│   ├── routes/
+│   ├── server.js
+│   └── package.json
+│
+├── .gitignore
+└── README.md
+```
 
-### 1. Backend
+## Installation and Setup
 
-Open a terminal:
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/ExpenseFlow.git
+cd ExpenseFlow
+```
+
+### 2. Setup Backend
 
 ```bash
 cd server
 npm install
 ```
 
-Copy `.env.example` to `.env` and update `MONGO_URI` and `JWT_SECRET`.
+Create a `.env` file inside the server folder and configure your environment variables:
+
+```env
+PORT=5000
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_secret_key
+```
 
 Start the backend:
 
@@ -36,9 +104,7 @@ Start the backend:
 npm run dev
 ```
 
-Backend runs at `http://localhost:5000`.
-
-### 2. Frontend
+### 3. Setup Frontend
 
 Open another terminal:
 
@@ -48,20 +114,52 @@ npm install
 npm run dev
 ```
 
-Open `http://localhost:5173`.
+Open the local URL displayed in your terminal, usually:
 
-## Main features
+```text
+http://localhost:5173
+```
 
-- User registration and login
-- Password hashing
-- JWT authentication using HTTP-only cookies
-- Protected frontend routes
-- User-specific transaction and budget access
-- Income and expense transactions
-- Dashboard summary and charts
-- Category-wise monthly budgets
-- Search and filter transactions
+## Environment Variables
 
-## Important security note
+| Variable | Description |
+|---|---|
+| PORT | Backend server port |
+| MONGO_URI | MongoDB connection string |
+| JWT_SECRET | Secret key for JWT authentication |
 
-New accounts are created with the `user` role. Do not expose an admin role selection on public registration. Admin authorization middleware is included for future admin-only routes. For production deployment, configure HTTPS, CSRF protection, rate limiting, strict input validation, and production secrets.
+Never upload your actual `.env` file or expose your database credentials.
+
+## Screenshots
+
+Screenshots of the application will be added here.
+
+### Dashboard
+_Add your dashboard screenshot here._
+
+### Transactions
+_Add your transactions screenshot here._
+
+### Budgets
+_Add your budgets screenshot here._
+
+### Admin Panel
+_Add your admin panel screenshot here._
+
+## Future Improvements
+
+- Export financial reports to PDF or Excel
+- Monthly and yearly financial reports
+- Email notifications
+- Improved analytics and financial insights
+
+## Author
+
+**Mohd Uzair**
+
+- GitHub: https://github.com/uzairan0786-alt
+- LinkedIn: https://www.linkedin.com/in/mohd-uzair-84b499344
+
+## License
+
+This project is developed for learning and portfolio purposes.
